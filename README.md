@@ -1,2 +1,2 @@
 # pharmacovigilance-adr-task
-ADR Identification Basics – Pharmacovigilance Internship Task 1
+Pharmacovigilance Training – ADR Identification, Reporting and Causality Assessment
